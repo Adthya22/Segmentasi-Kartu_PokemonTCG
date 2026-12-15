@@ -1,0 +1,44 @@
+{
+  "0": {
+    "nama": "Basic ringan",
+    "jumlah": 6821,
+    "hp_rata": 69,
+    "generasi_rata": 5.5
+  },
+  "1": {
+    "nama": "VMAX / VSTAR / ex baru",
+    "jumlah": 571,
+    "hp_rata": 280,
+    "generasi_rata": 8.3
+  },
+  "2": {
+    "nama": "Evolusi Stage 1",
+    "jumlah": 3934,
+    "hp_rata": 94,
+    "generasi_rata": 5.4
+  },
+  "3": {
+    "nama": "Kartu V",
+    "jumlah": 600,
+    "hp_rata": 208,
+    "generasi_rata": 8.0
+  },
+  "4": {
+    "nama": "Kartu EX",
+    "jumlah": 584,
+    "hp_rata": 164,
+    "generasi_rata": 4.9
+  },
+  "5": {
+    "nama": "Evolusi Stage 2",
+    "jumlah": 1229,
+    "hp_rata": 131,
+    "generasi_rata": 5.3
+  },
+  "6": {
+    "nama": "Kartu GX",
+    "jumlah": 601,
+    "hp_rata": 214,
+    "generasi_rata": 7.0
+  }
+}
